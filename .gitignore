@@ -1,0 +1,10 @@
+# Root Level Ignore
+node_modules/
+.env
+
+# MacOS
+.DS_Store
+
+# Editor directories and files
+.vscode
+.idea

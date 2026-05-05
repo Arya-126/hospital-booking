@@ -31,7 +31,7 @@ const handleAddAdmin = async (e) => {
         .then((res) => {
           toast.success(res.data.message);
           setIsAuthenticated(true);
-          navigateTo("/");
+          navigateTo("/doctors");
           setFirstName("");
           setLastName("");
           setEmail("");
